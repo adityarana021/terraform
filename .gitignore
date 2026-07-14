@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+
+# Variables
+terraform.tfvars
+*.auto.tfvars
+*.tfvars
+*.tfvars.json
+
+# AWS
+.aws/
+
+# SSH Keys
+*.pem
+*.ppk
+vprofilekey
+vprofilekey.pub
+
+# IDE
+.vscode/
+.idea/
